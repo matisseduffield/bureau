@@ -1,0 +1,1 @@
+exchange,money,travel,fx,forex,crypto,bitcoin,dollar,euro,pound,yen,fee,calculator,chart,offline

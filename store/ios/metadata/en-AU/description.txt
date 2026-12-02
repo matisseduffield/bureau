@@ -1,0 +1,18 @@
+Bureau is a currency converter that also shows where the rate has been.
+
+Under the conversion is a trend for the pair over a week, a month or a year, with the change over the period. One look tells you whether today's rate is high or low.
+
+Without a connection it keeps working on the last rates it fetched, and says how old they are.
+
+It remembers your pair, amount, fee and trend range, and keeps your recent currencies at the top of the list.
+
+- About 150 currencies and ten major coins, searchable by name, code or country
+- Rates refresh every minute while the app is open
+- Sums in the amount box, such as 12 × 3.5
+- A bank or card fee, as a percentage, applied to every result
+- Share a conversion as text
+- Light and dark themes, following your phone's setting
+
+No account. No ads. Nothing to set up.
+
+Live rates come from Coinbase, with daily rates from ExchangeRate-API. The trend uses European Central Bank reference rates, through Frankfurter, where they exist. Coins and other currencies in the trend, and rates when the first two can't be reached, come from the currency-api project's daily files on jsDelivr and Cloudflare Pages. All rates are indicative. Check with your bank before moving money.

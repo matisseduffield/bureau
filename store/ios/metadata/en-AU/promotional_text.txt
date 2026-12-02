@@ -1,0 +1,1 @@
+A converter that shows where the rate has been: a week, a month or a year of trend under every conversion. Without a connection it runs on the last rates it fetched.
