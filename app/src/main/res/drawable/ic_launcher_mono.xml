@@ -1,0 +1,49 @@
+<!-- The board flap in one colour for themed icons: the board faint, the euro over the dollar solid. Same place and size as the launcher drawing (the 1024 square on the middle 72 dp). Made by design-reference/icon-refresh/ship_three.py. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18"
+        android:scaleX="0.0703125"
+        android:scaleY="0.0703125">
+        <group>
+            <clip-path android:pathData="M0,0H1024V505H0Z" />
+            <group>
+                <clip-path android:pathData="M316,190H708A66,66 0 0 1 774,256V768A66,66 0 0 1 708,834H316A66,66 0 0 1 250,768V256A66,66 0 0 1 316,190Z" />
+                <path
+                    android:pathData="M316,190H708A66,66 0 0 1 774,256V768A66,66 0 0 1 708,834H316A66,66 0 0 1 250,768V256A66,66 0 0 1 316,190ZM220,512A30,30 0 1 0 280,512A30,30 0 1 0 220,512ZM744,512A30,30 0 1 0 804,512A30,30 0 1 0 744,512Z"
+                    android:fillColor="#FFFFFF"
+                    android:fillAlpha="0.4"
+                    android:fillType="evenOdd" />
+            </group>
+            <path
+                android:pathData="M648,372A152,196 0 0 0 386,512"
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="64" />
+            <path
+                android:pathData="M318,420H554L554,420V470L554,470H318L318,470V420L318,420Z"
+                android:fillColor="#FFFFFF" />
+        </group>
+        <group>
+            <clip-path android:pathData="M0,519H1024V1119H0Z" />
+            <group>
+                <clip-path android:pathData="M316,190H708A66,66 0 0 1 774,256V768A66,66 0 0 1 708,834H316A66,66 0 0 1 250,768V256A66,66 0 0 1 316,190Z" />
+                <path
+                    android:pathData="M316,190H708A66,66 0 0 1 774,256V768A66,66 0 0 1 708,834H316A66,66 0 0 1 250,768V256A66,66 0 0 1 316,190ZM220,512A30,30 0 1 0 280,512A30,30 0 1 0 220,512ZM744,512A30,30 0 1 0 804,512A30,30 0 1 0 744,512Z"
+                    android:fillColor="#FFFFFF"
+                    android:fillAlpha="0.4"
+                    android:fillType="evenOdd" />
+            </group>
+            <path
+                android:pathData="M512,512A146,100 0 1 1 384,664"
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="64" />
+            <path
+                android:pathData="M486,708H538L538,708V786L538,786H486L486,786V708L486,708Z"
+                android:fillColor="#FFFFFF" />
+        </group>
+    </group>
+</vector>

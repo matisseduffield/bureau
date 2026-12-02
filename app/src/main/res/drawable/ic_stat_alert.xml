@@ -1,21 +1,49 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Status-bar icon for rate alerts: the launcher icon's arrows (same path and
-     stroke as ic_launcher_foreground), scaled to fill 18 of the 24dp, white on transparent. -->
+<!-- Status-bar icon for rate alerts: the launcher's board flap in white, the board faint and the euro over the dollar solid, filling 22 of the 24 dp. Made by design-reference/icon-refresh/ship_three.py. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"
     android:height="24dp"
     android:viewportWidth="24"
     android:viewportHeight="24">
     <group
-        android:scaleX="0.375"
-        android:scaleY="0.375"
-        android:translateX="-8.25"
-        android:translateY="-8.25">
-        <path
-            android:pathData="M42,32V76M30,64L42,76L54,64M66,76V32M54,44L66,32L78,44"
-            android:strokeColor="#FFFFFFFF"
-            android:strokeWidth="6.6"
-            android:strokeLineCap="round"
-            android:strokeLineJoin="round" />
+        android:translateX="-5.49"
+        android:translateY="-5.49"
+        android:scaleX="0.034161"
+        android:scaleY="0.034161">
+        <group>
+            <clip-path android:pathData="M0,0H1024V505H0Z" />
+            <group>
+                <clip-path android:pathData="M316,190H708A66,66 0 0 1 774,256V768A66,66 0 0 1 708,834H316A66,66 0 0 1 250,768V256A66,66 0 0 1 316,190Z" />
+                <path
+                    android:pathData="M316,190H708A66,66 0 0 1 774,256V768A66,66 0 0 1 708,834H316A66,66 0 0 1 250,768V256A66,66 0 0 1 316,190ZM220,512A30,30 0 1 0 280,512A30,30 0 1 0 220,512ZM744,512A30,30 0 1 0 804,512A30,30 0 1 0 744,512Z"
+                    android:fillColor="#FFFFFF"
+                    android:fillAlpha="0.4"
+                    android:fillType="evenOdd" />
+            </group>
+            <path
+                android:pathData="M648,372A152,196 0 0 0 386,512"
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="64" />
+            <path
+                android:pathData="M318,420H554L554,420V470L554,470H318L318,470V420L318,420Z"
+                android:fillColor="#FFFFFF" />
+        </group>
+        <group>
+            <clip-path android:pathData="M0,519H1024V1119H0Z" />
+            <group>
+                <clip-path android:pathData="M316,190H708A66,66 0 0 1 774,256V768A66,66 0 0 1 708,834H316A66,66 0 0 1 250,768V256A66,66 0 0 1 316,190Z" />
+                <path
+                    android:pathData="M316,190H708A66,66 0 0 1 774,256V768A66,66 0 0 1 708,834H316A66,66 0 0 1 250,768V256A66,66 0 0 1 316,190ZM220,512A30,30 0 1 0 280,512A30,30 0 1 0 220,512ZM744,512A30,30 0 1 0 804,512A30,30 0 1 0 744,512Z"
+                    android:fillColor="#FFFFFF"
+                    android:fillAlpha="0.4"
+                    android:fillType="evenOdd" />
+            </group>
+            <path
+                android:pathData="M512,512A146,100 0 1 1 384,664"
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="64" />
+            <path
+                android:pathData="M486,708H538L538,708V786L538,786H486L486,786V708L486,708Z"
+                android:fillColor="#FFFFFF" />
+        </group>
     </group>
 </vector>
